@@ -20,6 +20,16 @@ By constantly listening to the **user's insights** and **data** to make sure itâ
 # Act collectively
 NO need the best skills individually
 
-BUT the **best as a team** to create **human synergy** based on shared common values such as respect, openness, empathy, curiosity, commitment, discipline, determination, reliability, dedication, creativity
+BUT the **best as a team** to create **human synergy** based on shared common values such as
+- respect
+- openness
+- empathy
+- curiosity
+- commitment 
+- discipline 
+- determination 
+- reliability
+- dedication 
+- creativity
 
 Create the **environment** to act collectively through the **tools and processes**: collaborative tools, conditions to voice out and  be heard, processes of brain sharing
