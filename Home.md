@@ -1,1 +1,1 @@
-Welcome to the thelabo wiki!
+Welcome to The Labo wiki!
