@@ -14,7 +14,8 @@ Adopt a smart and efficient way to build the solution
 Build it based on a **lean approach** to validate solution with minimum resources = hit the market as early as 
 possible and then **iterate** until the solution is on the right track
 
-By constantly listening to the **user's insights** and **data** to make sure it’s on the right track
+By constantly listening to the **user's insights** and **data** to make sure it’s on the right track - data is the North Star (in case of wandering) bringing transparency by monitoring metrics against the objectives
+
 
 
 # Act collectively
@@ -24,6 +25,7 @@ BUT the **best as a team** to create **human synergy** based on shared common va
 - respect
 - openness
 - empathy
+- humility
 - curiosity
 - commitment 
 - discipline 
@@ -33,3 +35,6 @@ BUT the **best as a team** to create **human synergy** based on shared common va
 - creativity
 
 Create the **environment** to act collectively through the **tools and processes**: collaborative tools, conditions to voice out and  be heard, processes of brain sharing
+
+Let team members move beyond their original functions in order to reinforce considerably the emulsion of human synergy in the inspiring environment 
+Feeling valued, fresh eyes bring a new angle and a trigger of creativity that should not be underestimated 
