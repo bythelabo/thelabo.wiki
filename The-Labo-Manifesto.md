@@ -35,8 +35,8 @@ BUT the **best as a team** to create **human synergy** based on shared common va
 - dedication 
 - creativity
 
-Create the **environment** to act collectively through the **tools and processes**: collaborative tools, conditions to voice out and  be heard, processes of brain sharing, transparent internal communication
+Create the **environment** to act collectively through the **tools and processes**: collaborative tools, conditions to voice out and  be heard, processes of brain sharing, transparent internal communication, digital operation
 
-Let team members **move beyond their original functions** in order to reinforce considerably the emulsion of human synergy in the inspiring environment 
+Let team members **move beyond their original functions** in order to reinforce considerably the emulsion of human synergy within the inspiring environment 
 
 **Feeling valued**, fresh eyes would bring new perspectives and a trigger of creativity that should not be underestimated 
