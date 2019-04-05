@@ -14,7 +14,7 @@ Adopt a smart and efficient way to build the solution
 Build it based on a **lean approach** to validate solution with minimum resources = hit the market as early as 
 possible and then **iterate** until the solution is on the right track
 
-By constantly listening to the **user's insights** and **data** to make sure it’s on the right track - data is the North Star (in case of wandering for example) bringing transparency by monitoring metrics against the objectives
+By constantly listening to the **user's insights** and **data** in a **systematic way** to make sure it’s on the right track - data is the North Star (in case of wandering for example) bringing transparency by monitoring metrics against the objectives
 
 Be transparent with **open communication** with the client - pillar of trust
 
