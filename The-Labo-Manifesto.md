@@ -7,6 +7,7 @@ Draw a strategy to generate growth according to the **business goals**
 
 Define **objectives** with **success indicators** to set stakeholders’ satisfaction
 
+But don't think too much, as nothing beats the market to validate the theoretical strategy
 
 # Execute smartly
 Adopt a smart and efficient way to build the solution
